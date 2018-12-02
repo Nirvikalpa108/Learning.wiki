@@ -23,7 +23,6 @@
 
 ## Team culture and practices
 1. How would you describe your team culture?
-1. What are the top 3 most important things to you, in your life?
 1. How often do you all meet in person?
 1. How do you work together? (Daily stand-ups, retros?)
 1. How do you approach testing? Checking each other's code?
