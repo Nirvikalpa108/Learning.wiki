@@ -22,7 +22,7 @@ Layers of London brings together, for the first time, a significant collection o
 
 ## [Sheffield Theatres](https://www.sheffieldtheatres.co.uk/)
 ## [Bush Theatre](https://www.bushtheatre.co.uk/)
-## [High Tide Festival](https://www.hightide.org.uk/
+## [High Tide Festival](https://www.hightide.org.uk/)
 
 ## [Birkbeck History](http://www.camps.bbk.ac.uk/)
 ## [Liverpool Museum](http://www.liverpoolmuseums.org.uk/)
