@@ -6,3 +6,5 @@ This is where I will chart my learning journey. Welcome!
 [Eddie Jaoude 2Nov2018](https://github.com/Nirvikalpa108/Amina-learning/wiki/Eddie-Jaoude-2Nov2018)
 
 ## Industry research
+[Error agency questions Dec4](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Error-agency-questions-4-Dec-2018)
+[Error agency reconnaissance Dec2](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Error-agency-reconnaissance)
