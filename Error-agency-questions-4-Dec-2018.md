@@ -5,8 +5,9 @@
 1. How do you get new work?
 1. Who are your competitors as an agency?
 1. How much of your time is building new things vs maintaining?
-1. What is your ambition as an agency? What kind of new work do you aim to do in the next 1-2 years?
 1. What kind of client work is best suited to your skillset as an agency? What do you enjoy the most?
+1. What is your ambition as an agency? 
+1. What kind of new work do you aim to do in the next 1-2 years?
 
 ## Team culture and practices
 1. How did you all come together?
@@ -15,7 +16,7 @@
 1. How do you work together? (Daily stand-ups, retros?)
 1. How do you approach testing? Checking each other's code?
 1. Do you ever do pair programming?
-1. What is your approach to supporting the tech community? Diversity? "giving back"?
+1. How do you get involved in the tech community? (or any other community you see yourselves as part of)?
 
 ## Hiring
 1. Why are you hiring now? Have you hired in the past?
