@@ -36,5 +36,5 @@
 1. Why are you hiring now? Have you hired in the past?
 1. Why are you willing to hire someone who has a lot to learn? Who in the team will primarily support this person? Do they have experience doing this? What is their interest in doing this?
 1. How do you think it's best to help people just starting out with coding?
-1. What kinds of things would I be doing in the first one month? In the first three months?
+1. What kinds of things would you like your new hire to be doing in the first one and three month(s)?
 1. How long is the probation period?
