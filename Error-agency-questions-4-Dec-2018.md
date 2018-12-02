@@ -2,14 +2,13 @@
 
 
 ## Products
-1. Rooftop CMS doesn't seem to have taken off (by the looks of GitHub / Gitter) - why is that?
-1. How many users / paying customers are there?
-1. I saw that a job advert had been posted last year for a salesperson - what was the thinking behind doing this and what was the outcome?
 1. What is the ambition for this?
 1. How fierce is the competition?
-1. Layers of London on GH has lots of open issues - why? 
-1. Process of building LBP - looks like a mammoth project. How did you go about it? What was the experience like? Biggest challenges? What would they do differently next time?
-1. Building the APIs for Sony's Little Big Planet - please tell me more
+1. How many users / paying customers are there?
+1. I saw that a job advert had been posted last year for a salesperson - what was the thinking behind doing this and what was the outcome?
+1. Layers of London on GitHub has lots of open issues - why? 
+1. Sony's Little Big Planet looks like a mammoth project. How did you go about it? What was the experience like? Biggest challenges? What would they do differently next time?
+1. Please tell more more about building the APIs for Sony's Little Big Planet.
 
 
 ## Agency business
