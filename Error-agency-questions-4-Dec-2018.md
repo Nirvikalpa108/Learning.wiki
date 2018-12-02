@@ -2,24 +2,24 @@
 
 
 ## Products
-1. What is the ambition for this?
+1. What is the ambition for **Rooftop CMS**?
 1. How fierce is the competition?
 1. How many users / paying customers are there?
 1. I saw that a job advert had been posted last year for a salesperson - what was the thinking behind doing this and what was the outcome?
-1. Layers of London on GitHub has lots of open issues - why? 
-1. Sony's Little Big Planet looks like a mammoth project. How did you go about it? What was the experience like? Biggest challenges? What would they do differently next time?
+1. **Layers of London** on GitHub has lots of open issues - why? 
+1. **Sony's Little Big Planet** looks like a mammoth project. How did you go about it? What was the experience like? Biggest challenges? What would they do differently next time?
 1. Please tell more more about building the APIs for Sony's Little Big Planet.
 
 
 ## Agency business
-1. Which kinds of client work are your favourite?
-1. How much of your time is building new things vs maintaining?
-1. How many customers are recurrent?
+1. What % of total customers are recurrent?
 1. How do you get new work?
 1. You've chosen not to have much of a public presence on social media? Why is that? Is there no need to market?
 1. Who are your competitors as an agency?
+1. How much of your time is building new things vs maintaining?
 1. What is your ambition individually and as an agency? What kind of new work do you aim to do in the next 1-2 years?
 1. Has it just been the four of you since 2010, or were there others?
+1. Which kinds of client work are your favourite as an agency and as an individual?
 
 
 ## Team culture and practices
@@ -38,8 +38,3 @@
 1. How do you think it's best to help people just starting out with coding?
 1. What kinds of things would I be doing in the first one month? In the first three months?
 1. How long is the probation period?
-
-
-
-
-
