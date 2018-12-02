@@ -38,7 +38,7 @@
 1. What kinds of things would you like your new hire to be doing in the first one and three month(s)?
 1. How long is the probation period?
 
-##Questions for Ed
+## Ed
 1. What was your journey into web development?
 1. Which aspects of it do you enjoy the most?
 1. What are you hoping to build/work on in the next couple of years?
