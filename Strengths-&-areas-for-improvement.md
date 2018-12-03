@@ -34,3 +34,4 @@
 ## Motivation 
 * Not good at mundane, administrative work
 * Can lose motivation if not connected to end users
+* Can lack attention to detail
