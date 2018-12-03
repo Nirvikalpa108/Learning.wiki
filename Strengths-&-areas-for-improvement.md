@@ -3,9 +3,10 @@
 ## Analysis and reasoning
 * Reading and writing
 * Analysis (both qual and quant)
+* Research
 * Logical reasoning
 * Asking questions
-* can easily grasp the big picture
+* Easily grasps the big picture
 
 ## Working style
 * Very hard working and high levels of self discipline
