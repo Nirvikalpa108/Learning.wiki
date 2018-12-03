@@ -14,6 +14,7 @@
 1. How would you describe your team culture?
 1. How often do you all meet in person?
 1. How do you work together? (Daily stand-ups, retros?)
+1. How do you split the work between you? (I can see that you all have different specialisms, so would you typically all work on a project, but on different aspects?)
 1. How do you approach testing? Checking each other's code?
 1. Do you ever do pair programming?
 1. How do you get involved in the tech community? (or any other community you see yourselves as part of)?
