@@ -27,7 +27,7 @@
 * Easily go to the extreme; too much work and too little rest and relaxation leads to depression and burn out
 
 ## Autonomy
-* Do not function well in strict hierarchies or strict office cultures
+* Do not function well in strict hierarchies or office cultures with set working hours
 * Feel imprisoned when dominated by authority
 
 ## Motivation 
