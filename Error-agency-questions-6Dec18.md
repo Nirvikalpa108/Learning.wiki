@@ -14,8 +14,10 @@ I am preparing for my face to face interview with Martin, Andy and Paul from the
 
 ### Clients
 1. Which kind of client do you enjoy working with the most?
-1. How do you illicit and learn from client feedback?
 1. How do you make decisions about which clients to take on?
+1. How do you interact with your clients? Who is responsible for this relationship?
+1. How do you illicit and learn from client feedback?
+1. What do you do when something goes wrong with a client? Give an example.
 
 ### Team
 1. How would you describe your team culture and dynamic?
