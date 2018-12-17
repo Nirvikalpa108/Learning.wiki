@@ -1,4 +1,4 @@
-# Welcome to the Amina-learning wiki!
+# Welcome to the Amina Learning wiki!
 
 This is where I will chart my learning journey. Welcome!
 
