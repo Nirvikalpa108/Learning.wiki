@@ -1,6 +1,7 @@
-# Welcome to the Amina Learning wiki!
+# Welcome to where I keep my notes on my coding learning journey
 
-This is where I will chart my learning journey. Welcome!
+## Sprint 3 April to June 2019 - week notes
+[Week 1 - 8 April 2019](url)
 
 ## Call notes with amazing people
 [Eddie Jaoude 2Nov2018](https://github.com/Nirvikalpa108/Amina-learning/wiki/Eddie-Jaoude-2Nov2018)
