@@ -3,7 +3,8 @@
 This is where I keep my notes on my coding learning journey
 
 ## Sprint 3 April to June 2019 - week notes
-[Week 1 - 8 April 2019](https://github.com/Nirvikalpa108/Learning/wiki/8-April-2019)
+* [Week 1 - 8 April 2019](https://github.com/Nirvikalpa108/Learning/wiki/8-April-2019)
+* [Week 2 - 15 April 2019](https://github.com/Nirvikalpa108/Learning/wiki/15-April-2019)
 
 ## Call notes with amazing people
 [Eddie Jaoude 2Nov2018](https://github.com/Nirvikalpa108/Amina-learning/wiki/Eddie-Jaoude-2Nov2018)
