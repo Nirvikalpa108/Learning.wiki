@@ -10,7 +10,7 @@ This is where I keep my notes on my coding learning journey
 * [22 April](https://github.com/Nirvikalpa108/Learning/wiki/22-April)
 
 ### Retros
-* [8 April 2019](https://github.com/Nirvikalpa108/Learning/wiki/8-April-Retro)
+* [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April-Retro)
 
 ## Call notes with amazing people
 [Eddie Jaoude 2Nov2018](https://github.com/Nirvikalpa108/Amina-learning/wiki/Eddie-Jaoude-2Nov2018)
