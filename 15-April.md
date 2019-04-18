@@ -8,6 +8,10 @@ Amina holiday - look after Zak
 1. Other - Open source talk prep write and send to @Torgo
 1. Other - Jim Weirich talk prep
 
+
+1430-1530 Diaper
+1530-1630 Conference talk prep
+
 ## **Wednesday**
 Amina holiday - look after Hanin and Sofia
 
