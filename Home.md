@@ -5,8 +5,8 @@ This is where I keep my notes on my coding learning journey
 ## Sprint 3 April to June 2019 
 
 ### Sprint planning
-* [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April-2019)
-* [15 April](https://github.com/Nirvikalpa108/Learning/wiki/15-April-2019)
+* [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April)
+* [15 April](https://github.com/Nirvikalpa108/Learning/wiki/15-April)
 * [22 April](https://github.com/Nirvikalpa108/Learning/wiki/22-April)
 
 ### Retros
