@@ -1,12 +1,12 @@
 ## **Friday**
 Amina holiday - look after Zak
-1. Other - Open source talk prep write and send to @Torgo
-1. Other - Jim Weirich talk prep
 
 ## **Thursday**
-1. Other - Meet up with Pauline & Julia for a coding sesh
 1. Other - lunch @ PwC London Bridge
+1. Other - Meet up with Pauline for a coding sesh
 1. Diaper - try PR773 next steps agreed with Chase. 
+1. Other - Open source talk prep write and send to @Torgo
+1. Other - Jim Weirich talk prep
 
 ## **Wednesday**
 Amina holiday - look after Hanin and Sofia
