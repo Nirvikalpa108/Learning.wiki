@@ -4,13 +4,6 @@ Amina holiday - look after Zak
 ## **Thursday**
 1. Other - had lovely lunch with former client @ PwC
 1. Other - co-worked with Pauline and Julia
-1. Diaper - try PR773 next steps agreed with Chase. 
-1. Other - Open source talk prep write and send to @Torgo
-1. Other - Jim Weirich talk prep
-
-
-* 1430-1530 Diaper
-* 1530-1630 Conference talk prep
 
 ## **Wednesday**
 Amina holiday - look after Hanin and Sofia
