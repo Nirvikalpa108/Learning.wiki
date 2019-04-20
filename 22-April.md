@@ -1,11 +1,15 @@
 ## **Friday**
-## **Thursday**
+* Diaper - prep PR773
 
-## **Wednesday**
+## **Thursday**
 * CRUD - Use a gem to implement validations (when users fill stuff in incorrectly) with TDD ;)
 
-## **Tuesday**
+## **Wednesday**
 * LoL - choose and structure issue / ask Paul for feedback on structured solution
+* CRUD - attend Codebar if Sem agrees to look after Zak for me
+
+## **Tuesday**
+* Bathroom renovation at home and focus on my day job
 
 ## **Sunday**
 * Diaperbase - complete steps Chase told me to do on [PR773](https://github.com/rubyforgood/diaper/issues/773)
