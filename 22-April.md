@@ -1,3 +1,7 @@
+## **Saturday**
+* Other - Jan Krutisch meet up
+* Other - Linux workshop wooooohoooo
+
 ## **Friday**
 * Diaper - prep PR773
 
