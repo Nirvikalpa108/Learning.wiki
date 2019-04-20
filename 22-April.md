@@ -7,9 +7,9 @@
 * Diaper - prep PR773
 
 ## **Thursday**
+* LoL - choose and structure issue / ask Paul for feedback on structured solution
 
 ## **Wednesday**
-* LoL - choose and structure issue / ask Paul for feedback on structured solution
 * CRUD - attend Codebar if Sem agrees to look after Zak for me
 
 ## **Tuesday**
