@@ -7,20 +7,27 @@
 * Diaper - prep PR773
 
 ## **Thursday**
-* LoL - choose and structure issue / ask Paul for feedback on structured solution
+* LoL - complete issue
 
 ## **Wednesday**
+* LoL - structure issue
 * CRUD - attend Codebar if Sem agrees to look after Zak for me
 
 ## **Tuesday**
-* Bathroom renovation at home and focus on my day job
+* LoL - get Paul's feedback on whether worth working on chosen issue
 
-## **Sunday**
-* CRUD - sort out my git history
-* CRUD - Use a gem to implement validations (when users fill stuff in incorrectly) with TDD ;)
+## **Monday**
 * Other - plan how to structure my time to prepare my conference talks
 * Other - Jim Weirich research
 
+## **Sunday**
+* Diaper - refactored code on Diaper PR773
+* Diaper - read [Rails validation docs](https://guides.rubyonrails.org/active_record_validations.html)
+* Diaper - Chase will send me his idea on next steps.
+* CRUD - sorted out my git history. Note to self: commit on the go from now on!
+* CRUD - wrote test for cooks from validation and sent to Rob seeking feedback.
+* LoL - chose [issue 476](https://github.com/layersoflondon/application/issues/476) to complete during the week.
+
 ## **Saturday**
 * Diaperbase - paired with Chase on [PR773](https://github.com/rubyforgood/diaper/issues/773). We discovered what we need to do next to complete the issue. I have some code I need to send to him before our next session on Saturday.
-* Diaper - draft code Chase told me to.
+* Diaper - wrote [draft code](https://gist.github.com/Nirvikalpa108/f70b5428d250bbc853a20501264e803a) Chase and I agreed about.
