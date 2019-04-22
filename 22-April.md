@@ -18,7 +18,7 @@
 
 ## **Monday**
 * Other - planned Jim Weirich talk structure. Planned to do 30mins research for the talk everyday for the next 4 days and organise interviews with Rubyists who knew him. Will feedback to Jan about my proposed talk structure when I meet him on Saturday morning and will also discuss what I've learnt about him through watching his conference talks and reading about him online.
-* Diaper - read through Chase's next steps document.
+* Diaper - read through Chase's next steps document and sent clarification questions.
 
 ## **Sunday**
 * Diaper - refactored code on Diaper PR773
