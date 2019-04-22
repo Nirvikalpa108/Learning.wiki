@@ -14,16 +14,15 @@
 * CRUD - attend Codebar if Sem agrees to look after Zak for me
 
 ## **Tuesday**
-* LoL - get Paul's feedback on whether worth working on chosen issue
+* LoL - get Paul's feedback on whether worth working on [issue 476](https://github.com/layersoflondon/application/issues/476
 
 ## **Monday**
-* Other - plan how to structure my time to prepare my conference talks
-* Other - Jim Weirich research
+* Other - planned Jim Weirich talk structure. Planned to do 30mins research for the talk everyday for the next 4 days and organise interviews with Rubyists who knew him. Will feedback to Jan about my proposed talk structure when I meet him on Saturday morning and will also discuss what I've learnt about him through watching his conference talks and reading about him online.
+* Diaper - read through Chase's next steps document.
 
 ## **Sunday**
 * Diaper - refactored code on Diaper PR773
 * Diaper - read [Rails validation docs](https://guides.rubyonrails.org/active_record_validations.html)
-* Diaper - Chase will send me his idea on next steps.
 * CRUD - sorted out my git history. Note to self: commit on the go from now on!
 * CRUD - wrote test for cooks from validation and sent to Rob seeking feedback.
 * LoL - chose [issue 476](https://github.com/layersoflondon/application/issues/476) to complete during the week.
