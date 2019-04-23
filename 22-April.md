@@ -18,8 +18,8 @@
 * Other - 30mins Jim
 
 ## **Tuesday**
-* LoL - get Paul's feedback on whether worth working on [issue 476](https://github.com/layersoflondon/application/issues/476
-* LoL - structure issue
+* LoL - got Paul's go-ahead on [issue 476](https://github.com/layersoflondon/application/issues/476) and structure
+* LoL - spent 1 hour working on issue 476
 * Other - 30mins Jim
 
 ## **Monday**
