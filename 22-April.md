@@ -10,11 +10,12 @@
 * LoL - complete issue
 
 ## **Wednesday**
-* LoL - structure issue
+* CRUD - follow Rob's advice on putting validations in model and how to write my feature test.
 * CRUD - attend Codebar if Sem agrees to look after Zak for me
 
 ## **Tuesday**
 * LoL - get Paul's feedback on whether worth working on [issue 476](https://github.com/layersoflondon/application/issues/476
+* LoL - structure issue
 
 ## **Monday**
 * Other - planned Jim Weirich talk structure. Planned to do 30mins research for the talk everyday for the next 4 days and organise interviews with Rubyists who knew him. Will feedback to Jan about my proposed talk structure when I meet him on Saturday morning and will also discuss what I've learnt about him through watching his conference talks and reading about him online.
