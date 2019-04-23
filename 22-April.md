@@ -20,7 +20,7 @@
 ## **Tuesday**
 * LoL - got Paul's go-ahead on [issue 476](https://github.com/layersoflondon/application/issues/476) and structure
 * Other - watched 1hour+ of Jim Weirich talks on Youtube
-* CRUD - made changes suggested in Rob's code review and update spec test after receiving his Slack feedback.
+* CRUD - made changes suggested in Rob's code review and updated spec test after receiving his Slack feedback.
 
 ## **Monday**
 * Other - planned Jim Weirich talk structure. Planned to do 30mins research for the talk everyday for the next 4 days and organise interviews with Rubyists who knew him. Will feedback to Jan about my proposed talk structure when I meet him on Saturday morning and will also discuss what I've learnt about him through watching his conference talks and reading about him online.
