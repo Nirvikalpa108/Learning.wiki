@@ -22,15 +22,3 @@ This is where I keep my notes on my coding learning journey
 Here I'm keeping notes of things I want to learn in Sprint 4.
 
 * Read book about rails and docker (in the error -> resources -> books folder) from work
-
-## Call notes with amazing people
-[Eddie Jaoude 2Nov2018](https://github.com/Nirvikalpa108/Amina-learning/wiki/Eddie-Jaoude-2Nov2018)
-
-## Job preparation
-[Amina's skill matrix](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Strengths-&-areas-for-improvement)
-
-[Error agency questions Dec7](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Error-agency-questions-6Dec18)
-
-[Error agency questions Dec4](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Error-agency-questions-4-Dec-2018)
-
-[Error agency reconnaissance Dec2](https://github.com/Nirvikalpa108/Amina-management-system/wiki/Error-agency-reconnaissance)
