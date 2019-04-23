@@ -9,17 +9,16 @@
 * Other - 30mins Jim
 
 ## **Thursday**
-* LoL - complete issue
 * Other - 30mins Jim
 
 ## **Wednesday**
+* LoL - complete issue
 * CRUD - follow Rob's advice on putting validations in model and how to write my feature test.
 * CRUD - attend Codebar if Sem agrees to look after Zak for me
 * Other - 30mins Jim
 
 ## **Tuesday**
 * LoL - got Paul's go-ahead on [issue 476](https://github.com/layersoflondon/application/issues/476) and structure
-* LoL - spent 1 hour working on issue 476
 * Other - 30mins Jim
 
 ## **Monday**
