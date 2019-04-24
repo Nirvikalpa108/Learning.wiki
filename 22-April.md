@@ -13,11 +13,11 @@
 * LoL - complete issue
 
 ## **Wednesday**
-* CRUD - created presence validation helper and messaged Rob about test errors I don't understand.
+* CRUD - created presence validation helper and troubleshooted REST issue.
 
 * LoL - set up locally and set up branch structure.
 * Other - 30mins Jim
-* CRUD - attend Codebar.
+* CRUD - meet Rob at Codebar.
 
 ## **Tuesday**
 * LoL - got Paul's go-ahead on [issue 476](https://github.com/layersoflondon/application/issues/476) and structure
