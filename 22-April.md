@@ -15,7 +15,6 @@
 ## **Wednesday**
 * CRUD - created presence validation helper and troubleshooted REST issue.
 
-* LoL - set up locally and set up branch structure.
 * Other - 30mins Jim
 * CRUD - meet Rob at Codebar.
 
