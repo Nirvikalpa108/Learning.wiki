@@ -13,7 +13,9 @@
 * LoL - complete issue
 
 ## **Wednesday**
-* CRUD - make validations feature test pass.
+* CRUD - created presence validation helper and messaged Rob about test errors I don't understand.
+* LoL - set up locally and set up branch structure.
+
 * Other - 30mins Jim
 * CRUD - attend Codebar.
 
