@@ -10,11 +10,11 @@
 
 ## **Thursday**
 * Other - 30mins Jim
+* LoL - complete issue
 
 ## **Wednesday**
-* LoL - complete issue
-* Other - 30mins Jim
 * CRUD - make validations feature test pass.
+* Other - 30mins Jim
 * CRUD - attend Codebar.
 
 ## **Tuesday**
