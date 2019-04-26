@@ -5,5 +5,5 @@
 ## What could have been improved
 * I spent a lot of time this week concentrating on non-coding work in my dayjob so I haven't had much time to do Diaper work by myself or Jim Weirich prep, which is unfortunate. I can only try my best and keep going.
 
-## What am I looking forward to next week
+## What I am looking forward to next week
 * I'm excited to attend a ReactJS workshop next week on performance and the ReactJS Girls conference. I aim to do a React tutorial so that I can get the most out of it.
