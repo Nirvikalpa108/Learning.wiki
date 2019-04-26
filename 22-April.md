@@ -5,18 +5,16 @@
 * Other - 30mins Jim
 
 ## **Friday**
+* LoL - complete solution
 * Diaper - prep PR773
-* Other - 30mins Jim
+* Other - Jim prep reading before meeting with Jan tomorrow.
 
 ## **Thursday**
-* Other - 30mins Jim
-* LoL - complete issue
+* Other - received email feedback from the organiser of the ReactJS workshop next Thursday on what I should prepare to get an introduction to React.
 
 ## **Wednesday**
 * CRUD - created presence validation helper and troubleshooted REST issue.
-
-* Other - 30mins Jim
-* CRUD - meet Rob at Codebar.
+* CRUD - met Rob at Codebar and pushed all the TDD work we had been doing on the cooks form and validation.
 
 ## **Tuesday**
 * LoL - got Paul's go-ahead on [issue 476](https://github.com/layersoflondon/application/issues/476) and structure
