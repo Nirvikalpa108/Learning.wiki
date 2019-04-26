@@ -5,10 +5,11 @@
 * Other - 30mins Jim
 
 ## **Friday**
-* Diaper - started working on PR773. Sent questions to Chase.
-* LoL - complete solution
 * Diaper - complete [Rails Routing](https://guides.rubyonrails.org/routing.html) and [Action Controller](https://guides.rubyonrails.org/action_controller_overview.html) reading.
 * Other - Jim prep reading before meeting with Jan tomorrow.
+* Diaper - started working on PR773. Sent questions to Chase.
+* LoL - committed a solution to 2 issues, which I am proud of; [PR528](https://github.com/layersoflondon/application/pull/528)
+* LoL - received a code review for [PR527](https://github.com/layersoflondon/application/pull/527) and found more problems(!) which I will need to address next week.
 
 ## **Thursday**
 * Other - received email feedback from the organiser of the ReactJS workshop next Thursday on what I should prepare to get an introduction to React.
