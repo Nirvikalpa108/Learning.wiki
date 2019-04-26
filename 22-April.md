@@ -1,12 +1,13 @@
 ## **Saturday**
 * Other - Jan Krutisch meet up
-* Other - Linux workshop wooooohoooo
+* Other - Linux workshop
 * Diaper - pair with Chase.
 * Other - 30mins Jim
 
 ## **Friday**
+* Diaper - started working on PR773. Sent questions to Chase.
 * LoL - complete solution
-* Diaper - prep PR773
+* Diaper - complete [Rails Routing](https://guides.rubyonrails.org/routing.html) and [Action Controller](https://guides.rubyonrails.org/action_controller_overview.html) reading.
 * Other - Jim prep reading before meeting with Jan tomorrow.
 
 ## **Thursday**
