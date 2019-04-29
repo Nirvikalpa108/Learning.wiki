@@ -2,9 +2,9 @@
 React Girls Conference
 
 ## **Thursday**
+* Other - React tutorial
 
 ## **Wednesday**
-* Other - React tutorial
 * CRUD - Codebar
 
 ## **Tuesday**
