@@ -9,6 +9,7 @@ This is where I keep my notes on my coding learning journey
 * [15 April](https://github.com/Nirvikalpa108/Learning/wiki/15-April)
 * [22 April](https://github.com/Nirvikalpa108/Learning/wiki/22-April)
 * [29 April](https://github.com/Nirvikalpa108/Learning/wiki/29-April)
+* [6 May](https://github.com/Nirvikalpa108/Learning/wiki/6-May)
 
 ### Retros
 * [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April-Retro)
