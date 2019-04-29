@@ -1,11 +1,10 @@
 ## **Saturday**
-* Other - Jan Krutisch meet up
+* Other - Jan Krutisch met
 * Other - Linux workshop
-* Diaper - pair with Chase.
-* Other - 30mins Jim
+* Diaper - paired with Chase.
 
 ## **Friday**
-* Diaper - complete [Rails Routing](https://guides.rubyonrails.org/routing.html) and [Action Controller](https://guides.rubyonrails.org/action_controller_overview.html) reading.
+* Diaper - completed [Rails Routing](https://guides.rubyonrails.org/routing.html) and [Action Controller](https://guides.rubyonrails.org/action_controller_overview.html) reading.
 * Other - Jim prep reading before meeting with Jan tomorrow.
 * Diaper - started working on PR773. Sent questions to Chase.
 * LoL - committed a solution to 2 issues, which I am proud of; [PR528](https://github.com/layersoflondon/application/pull/528)
