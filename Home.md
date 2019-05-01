@@ -24,3 +24,5 @@ This is where I keep my notes on my coding learning journey
 Here I'm keeping notes of things I want to learn in Sprint 4.
 
 * Read book about rails and docker (in the error -> resources -> books folder) from work
+* React CRUD app
+* Make my own personal website
