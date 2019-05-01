@@ -2,6 +2,7 @@
 React Girls Conference
 
 ## **Thursday**
+React Performance Workshop
 
 ## **Wednesday**
 * LoL - solved PR and pushed commit.
