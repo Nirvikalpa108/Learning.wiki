@@ -30,3 +30,4 @@ Here I'm keeping notes of things I want to learn in Sprint 4.
 * Make my own personal website
 * Computer hardware 101
 * Install Linux on a Thinkpad
+* Take inspiration from these potential [side projects](https://github.com/kkavita92/demystifying-tech-tests)
