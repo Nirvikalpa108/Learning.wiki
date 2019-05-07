@@ -1,10 +1,11 @@
 ## **Friday**
 ## **Thursday**
 ## **Wednesday**
+* CRUD - attend Codebar. Make show/edit/destroy functionality.
+
 ## **Tuesday**
+* Other - finished Jim Weirich draft talk structure and sent to @Torgo (finally!)
 
 ### ## **Week structure**
-* CRUD - make a dropdown for cuisine types. make it an enumerable. 
 * LoL - choose new issue
 * Diaper - 
-* Other - finish Jim Weirich talk
