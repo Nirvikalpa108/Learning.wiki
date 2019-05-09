@@ -1,8 +1,9 @@
 ## **Friday**
+* LoL - complete new issue.
 * Diaper - pair with Chase. Complete commits. Prepare for session.
 
 ## **Thursday**
-* LoL - complete new issue.
+* Other - prep Simon GitHub email re Brighton Ruby open source talk prep
 
 ## **Wednesday**
 * CRUD - attend Codebar. Make show/edit/destroy functionality.
