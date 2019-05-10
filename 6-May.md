@@ -1,12 +1,11 @@
 ## **Friday**
-* LoL - complete new issue.
-* Diaper - pair with Chase. Complete commits. Prepare for session.
+* Diaper - paired with Chase. 
 
 ## **Thursday**
-* Other - prep Simon GitHub email re Brighton Ruby open source talk prep
+* Other - messaged Simon GitHub on Twitter re Brighton Ruby open source talk prep (but haven't heard back)
 
 ## **Wednesday**
-* CRUD - attend Codebar. Make show/edit/destroy functionality.
+* CRUD - attended Codebar. Made show/edit/destroy functionality.
 
 ## **Tuesday**
 * Other - finished Jim Weirich draft talk structure and sent to @Torgo (finally!)
