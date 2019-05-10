@@ -1,16 +1,17 @@
-CRUD app @purinkle 9 May feedback
+## CRUD app changes to make this week 
+@purinkle 9 May feedback:
 
 Be mindful of the way I write commit pages - they need to be in the present tense - eg "add a cook page". Think if I applied this commit, what would it do? 
 
-Cook Test
-Index - look at placing of Show link
-Remove anything to do with editing and add it to the edit test.
-Add have_title method
+### Cook Test
+* Index - look at placing of Show link
+* Remove anything to do with editing and add it to the edit test.
+* Add have_title method
 
-Edit Test
-Cooks controller update method - add use case for update failure
-Cooks form - extract out into partial
+### Edit Test
+* Cooks controller update method - add use case for update failure
+* Cooks form - extract out into partial
 
-Destroy Test
+### Destroy Test
 
-Add factory bott
+### Add factory bott
