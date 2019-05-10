@@ -1,5 +1,20 @@
+# Week structure
 
-## CRUD
+## **Friday**
+* CRUD - pair with Pablo.
+* Other - finalise Jim talk.
+
+## **Thursday**
+* LoL - choose issue and structure.
+
+## **Wednesday**
+* CRUD - attended Codebar. Amend Show test and create edit and destroy tests. Also, write the ReadMe.
+
+## **Tuesday**
+* Other - discuss Jim Weirich draft talk with @Torgo 
+
+
+# CRUD app notes
 
 Marianne suggestion on how to write a good [ReadMe](https://medium.com/@meakaakka/a-beginners-guide-to-writing-a-kickass-readme-7ac01da88ab3)
 
