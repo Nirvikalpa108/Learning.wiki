@@ -14,7 +14,7 @@
 * Other - discuss Jim Weirich draft talk with @Torgo 
 
 
-# CRUD app notes
+# CRUD feedback notes
 
 Marianne suggestion on how to write a good [ReadMe](https://medium.com/@meakaakka/a-beginners-guide-to-writing-a-kickass-readme-7ac01da88ab3)
 
