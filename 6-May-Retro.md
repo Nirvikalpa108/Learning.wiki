@@ -17,4 +17,3 @@ I've reflected on why I've been pushing myself so hard. I think it's related to 
 
 ### Extras
 * If I'm really fantastic, I will start one Ruby koan.
-* I want to finish the feature test for my new portfolio website.
