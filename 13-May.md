@@ -24,7 +24,7 @@ Marianne suggestion on how to write a good [ReadMe](https://medium.com/@meakaakk
 Be mindful of the way I write commit pages - they need to be in the present tense - eg "add a cook page". Think if I applied this commit, what would it do? 
 
 #### Cook Test
-* Index - look at placing of Show link
+* Index - put the Show link on the "name" in the row, rather than creating a separate button for it.
 * Remove anything to do with editing and add it to the edit test.
 * Add have_title method
 
