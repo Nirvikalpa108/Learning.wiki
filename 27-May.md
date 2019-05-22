@@ -1,7 +1,6 @@
 ## Week structure
-* Attend Ruby Hamburg Unconference yay!
-* Finalise Jim Weirich powerpoint
+* LoL - yes, start again Amina! It's worth it! You were learning a lot!
 * Codebar
-* LoL issue
-* Diaper pair (if I can find somewhere quiet in Hamburg?)
+* Diaper 
+* Exercism
 * Write blog post on my project management system for my self-taught coding journey
