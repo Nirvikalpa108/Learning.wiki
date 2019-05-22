@@ -1,7 +1,17 @@
-## Week structure
-* Attend Ruby Hamburg Unconference yay!
-* Finalise Jim Weirich powerpoint
+### Saturday & Sunday
+* Hamburg Ruby Unconf
+### Friday
+* Travel to Hamburg for Ruby Unconf
+* Exercism
+* complete Jim Weirich slides
+* ask Jan/Andreas for feedback on slides
+### Thursday
+* Exercism
+* created Jim Weirich slides
+### Wednesday
+* Summarised Jim Weirich interviews
+* Exercism
 * Codebar
-* LoL issue
-* Diaper pair (if I can find somewhere quiet in Hamburg?)
-* Write blog post on my project management system for my self-taught coding journey
+### Tuesday
+* Started Exercism's Ruby track, which was phenomenal! 
+* Collated Jim Weirich interviews done so far
