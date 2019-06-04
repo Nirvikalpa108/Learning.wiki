@@ -32,13 +32,10 @@ This is where I keep my notes on my coding learning journey
 
 Here I'm keeping notes of things I want to learn in Sprint 4.
 
+* React and Node.js CRUD app (start with freecodecamp's curriculum)
 * Complete vim exercism track
 * Write blog post on my project management system for my self-taught coding journey
-* Read book about rails and docker (in the error -> resources -> books folder) from work
-* React and Node.js CRUD app (start with freecodecamp's curriculum)
 * Make my own personal website
-* Computer hardware 101
 * Install Linux on a Thinkpad
 * Play with my new RaspPi!
-* Take inspiration from these potential [side projects](https://github.com/kkavita92/demystifying-tech-tests)
-* Take a week long  break from coding
+* Complete these [side projects](https://github.com/kkavita92/demystifying-tech-tests)
