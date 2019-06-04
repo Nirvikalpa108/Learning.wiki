@@ -1,7 +1,12 @@
-## Week structure
-* LoL - yes, start again Amina! It's worth it! You were learning a lot!
-* Exercism with Chase on Wednesday TBD Eid?
-* Diaper with Chase on Sunday
-* CRUD by myself (or with Pablo?)
+### Sunday
+* Diaper with Chase [ask him for time reschedule]
+
+### Friday
+* Exercism/Codewars with Pablo on Friday at the Thoughtbot office hour
+
+### Thursday
 * Preparation Brighton Ruby talk
-* Write blog post on my project management system for my self-taught coding journey
+
+### Wednesday
+* Exercism with Chase 
+* Rails CRUD & Exercism/Codewars with Rob at Codebar
