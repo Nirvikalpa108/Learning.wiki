@@ -8,5 +8,5 @@
 * Preparation Brighton Ruby talk
 
 ### Wednesday
-* Exercism with Chase (finish Acronym language comment & complete spaceage)
+* Exercism with Chase (finish Acronym language comment & complete Spaceage)
 * Rob at Codebar: Fizzbuzz Ruby programme & Exercism (complete Pangram)
