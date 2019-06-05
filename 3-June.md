@@ -2,11 +2,11 @@
 * Diaper with Chase [ask him for time reschedule]
 
 ### Friday
-* Exercism/Codewars with Pablo on Friday at the Thoughtbot office hour
+* Pablo at Thoughtbot: Exercism High scores
 
 ### Thursday
 * Preparation Brighton Ruby talk
 
 ### Wednesday
-* Exercism with Chase 
-* Rails CRUD & Exercism/Codewars with Rob at Codebar
+* Exercism with Chase (finish Acronym language comment & complete spaceage)
+* Rob at Codebar: Fizzbuzz Ruby programme & Exercism (complete Pangram)
