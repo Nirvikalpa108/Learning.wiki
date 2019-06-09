@@ -1,4 +1,4 @@
-## Other
+## Additional
 * [Fizzbuzz](https://github.com/Nirvikalpa108/Fizzbuzz) written using TDD
 * A [Parse and Sort](https://github.com/Nirvikalpa108/ruby-parse) script for a file in Ruby
 
