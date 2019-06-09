@@ -14,6 +14,7 @@ This is where I keep my notes on my coding learning journey
 * [20 May](https://github.com/Nirvikalpa108/Learning/wiki/20-May)
 * [27 May](https://github.com/Nirvikalpa108/Learning/wiki/27-May)
 * [3 June](https://github.com/Nirvikalpa108/Learning/wiki/3-June)
+* [10 June](https://github.com/Nirvikalpa108/Learning/wiki/10-June)
 
 ### Retros
 * [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April-Retro)
@@ -24,6 +25,7 @@ This is where I keep my notes on my coding learning journey
 * [13 May](https://github.com/Nirvikalpa108/Learning/wiki/13-May-Retro)
 * [20 May](https://github.com/Nirvikalpa108/Learning/wiki/20-May-Retro)
 * [27 May](https://github.com/Nirvikalpa108/Learning/wiki/27-May-Retro)
+* [3 June](https://github.com/Nirvikalpa108/Learning/wiki/3-June-Retro)
 
 ### Key achievements
 * [PRs](https://github.com/Nirvikalpa108/Learning/wiki/PRs---April-to-June-2019)
