@@ -1,3 +1,7 @@
+## Other
+* [Fizzbuzz](https://github.com/Nirvikalpa108/Fizzbuzz) written using TDD
+* A [Parse and Sort](https://github.com/Nirvikalpa108/ruby-parse) script for a file in Ruby
+
 ## CRUD app
 * [13](https://github.com/Nirvikalpa108/Rails-blog/pull/13/commits/1ec9369225a072c566eb24e658b5ae9f15d002cf): managed to finally delete all of the original posts scaffold. So happy that I've created my own Rails CRUD app from scratch using TDD.
 * [12](https://github.com/Nirvikalpa108/Rails-blog/pull/12): created show, edit and destroy functionalities using TDD.
