@@ -6,29 +6,26 @@
 
 ### Friday
 * Takuma pair [React]
+* Install Chase gems
 
 ### Thursday
 * Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
+* Get RaspPi equipment
 
 ### Wednesday
-* Codebar [Rails CRUD]
+* Codebar [Write parse.rb tests]
 * Arnaud mentor call
+* Start Vim Exercism
 
 ### Tuesday
-* 
-
-## Action list
-* Prepare Jim talk as a 5 minute lightening talk to give at Euruko 
-* Complete reading for Brighton Ruby talk
+* Listen [Base CS](https://www.codenewbie.org/basecs) podcast 
 * Exercism (Read about attr_accessor in ruby)
-* Write the tests for the parse script [Learn how to test private methods in Ruby]
+* Complete reading for Brighton Ruby talk
+
+## Next week
+* Prepare Jim talk as a 5 minute lightening talk to give at Euruko 
 * Jim talk - reach out to people I didn't manage to interview last time
 * Brighton Ruby - find people to interview
-
-* React tutorial complete before Takuma pairing
 * Read a summary of Sandy Metz; single responsibility 
+* Do React with Takuma
 * Codewars
-* Get all the equipment I need for my RaspPi
-* Start Vim Exercism
-* Install Chase gems
-* Base CS Podcast
