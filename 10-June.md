@@ -7,6 +7,7 @@
 ### Friday
 * Takuma pair [React]
 * Install Chase gems
+* Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
 
 ### Thursday
 * Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
@@ -18,7 +19,8 @@
 * Start Vim Exercism
 
 ### Tuesday
-* Listen [Base CS](https://www.codenewbie.org/basecs) podcast 
+* Listened to episode 1 of the [Base CS](https://www.codenewbie.org/basecs) podcast 
+* Watched [Vim tutorial](https://www.youtube.com/watch?v=_NUO4JEtkDw)
 * Exercism (Read about attr_accessor in ruby)
 * Complete reading for Brighton Ruby talk
 
