@@ -27,3 +27,5 @@
 
 * Read a summary of Sandy Metz; single responsibility 
 * Codewars
+* Get all the equipment I need for my RaspPi
+* Start Vim Exercism
