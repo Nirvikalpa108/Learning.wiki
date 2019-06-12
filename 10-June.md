@@ -16,19 +16,26 @@
 ### Wednesday
 * Codebar [Write parse.rb tests]
 * Arnaud mentor call
-* Start Vim Exercism
+
+* Exercism (Read about attr_accessor in ruby)
+* Complete reading for Brighton Ruby talk
+* Jim talk - reach out to people I didn't manage to interview last time
 
 ### Tuesday
 * Listened to episode 1 of the [Base CS](https://www.codenewbie.org/basecs) podcast 
 * Watched [Vim tutorial](https://www.youtube.com/watch?v=_NUO4JEtkDw)
 * Watched how to [setup my RaspPi](https://www.youtube.com/watch?v=3VO4vGlQ1pg)
-* Exercism (Read about attr_accessor in ruby)
-* Complete reading for Brighton Ruby talk
 
 ## Next week
 * Prepare Jim talk as a 5 minute lightening talk to give at Euruko 
-* Jim talk - reach out to people I didn't manage to interview last time
 * Brighton Ruby - find people to interview
 * Read a summary of Sandy Metz; single responsibility 
 * Do React with Takuma
 * Codewars
+* Start Vim Exercism
+
+# Weekly targets
+* Exercism  or Codewars
+* Side project (TT)
+* Diaper
+* Work project
