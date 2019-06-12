@@ -21,6 +21,7 @@
 ### Tuesday
 * Listened to episode 1 of the [Base CS](https://www.codenewbie.org/basecs) podcast 
 * Watched [Vim tutorial](https://www.youtube.com/watch?v=_NUO4JEtkDw)
+* Watched how to [setup my RaspPi](https://www.youtube.com/watch?v=3VO4vGlQ1pg)
 * Exercism (Read about attr_accessor in ruby)
 * Complete reading for Brighton Ruby talk
 
