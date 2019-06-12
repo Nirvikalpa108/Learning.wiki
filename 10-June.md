@@ -14,12 +14,13 @@
 * Get RaspPi equipment
 
 ### Wednesday
+* Exercism completed (attr_accessor)
+* Parse.rb - attempted first test
+* Jim - emailed people I didn't manage to interview for Jim talk last time
+
+* Complete reading for Brighton Ruby talk
 * Codebar [Write parse.rb tests]
 * Arnaud mentor call
-
-* Exercism (Read about attr_accessor in ruby)
-* Complete reading for Brighton Ruby talk
-* Jim talk - reach out to people I didn't manage to interview last time
 
 ### Tuesday
 * Listened to episode 1 of the [Base CS](https://www.codenewbie.org/basecs) podcast 
