@@ -7,10 +7,10 @@
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
 
 ### Friday
-* Brighton Ruby edit
-* Brighton Ruby send interview requests
 * Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 * Exercism - prep x2
+* Brighton Ruby edit
+* Brighton Ruby send interview requests
 * Takuma pair
 
 ### Thursday
