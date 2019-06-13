@@ -2,25 +2,27 @@
 * Joko pair [React?]
 
 ### Saturday
+* Install Chase gems
+* Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
 
 ### Friday
-* Takuma pair [React]
-* Install Chase gems
-* Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
+* Brighton Ruby edit
+* Brighton Ruby send interview requests
+* Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
+* Exercism - prep x2
+* Takuma pair
 
 ### Thursday
-* Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
-* Get RaspPi equipment
+* ruby-fx script - made 50% tests pass
 
 ### Wednesday
 * Exercism completed (attr_accessor)
 * Parse.rb - attempted first test
 * Jim - emailed people I didn't manage to interview for Jim talk last time
-
-* Complete reading for Brighton Ruby talk
-* Codebar [Write parse.rb tests]
-* Arnaud mentor call
+* Brighton Ruby talk - completed reading
+* Codebar - completed parse.rb tests
+* Arnaud - mentor call
 
 ### Tuesday
 * Listened to episode 1 of the [Base CS](https://www.codenewbie.org/basecs) podcast 
@@ -28,11 +30,14 @@
 * Watched how to [setup my RaspPi](https://www.youtube.com/watch?v=3VO4vGlQ1pg)
 
 ## Next week
+* Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
+* Get RaspPi equipment
+* Make ruby-fx tests pass with [this article](https://thoughtbot.com/blog/using-hashes-to-bring-back-the-dinosaurs)
+* ruby-fx: write tests for error messages and ask Rob about how to factor a change of base rate and file type
 * Prepare Jim talk as a 5 minute lightening talk to give at Euruko 
 * Brighton Ruby - find people to interview
 * Read a summary of Sandy Metz; single responsibility 
-* Do React with Takuma
-* Codewars
+* React with Takuma
 * Start Vim Exercism
 
 # Weekly targets
