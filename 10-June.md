@@ -7,11 +7,12 @@
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
 
 ### Friday
-* Exercism - prep x2
 * Brighton Ruby edit
 * Brighton Ruby send interview requests
-* Takuma pair
 * Apply [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new)
+
+* Exercism triangle attempted
+* Paired with Takuma
 * sent off Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 
 ### Thursday
