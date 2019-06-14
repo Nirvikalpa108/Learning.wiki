@@ -5,12 +5,12 @@
 * Install Chase gems
 * Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
-
-### Friday
 * Brighton Ruby edit
 * Brighton Ruby send interview requests
-* Apply [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new)
 
+### Friday
+* Applied to [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new) submitting the Jim talk.
+* Jim - contacted more potential interviewees, recommended by Chad.
 * Exercism triangle attempted
 * Paired with Takuma
 * sent off Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
