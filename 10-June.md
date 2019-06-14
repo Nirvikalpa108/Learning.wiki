@@ -7,11 +7,11 @@
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
 
 ### Friday
-* Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 * Exercism - prep x2
 * Brighton Ruby edit
 * Brighton Ruby send interview requests
 * Takuma pair
+* sent off Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 
 ### Thursday
 * ruby-fx script - made 50% tests pass
