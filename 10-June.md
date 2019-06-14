@@ -11,6 +11,7 @@
 * Brighton Ruby edit
 * Brighton Ruby send interview requests
 * Takuma pair
+* Apply [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new)
 * sent off Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 
 ### Thursday
