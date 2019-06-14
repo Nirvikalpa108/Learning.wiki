@@ -5,8 +5,7 @@
 * Install Chase gems
 * Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
 * Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
-* Brighton Ruby edit
-* Brighton Ruby send interview requests
+* Brighton Ruby read and write up summary
 
 ### Friday
 * Applied to [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new) submitting the Jim talk.
