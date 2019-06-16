@@ -21,7 +21,7 @@
 * Install Chase gems
 
 # Weekly targets
-* Exercism  or Codewars
+* Exercism
 * Side project (TT)
 * Diaper
-* Work project
+* (Work project)
