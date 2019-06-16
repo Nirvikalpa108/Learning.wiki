@@ -15,6 +15,7 @@ This is where I keep my notes on my coding learning journey
 * [27 May](https://github.com/Nirvikalpa108/Learning/wiki/27-May)
 * [3 June](https://github.com/Nirvikalpa108/Learning/wiki/3-June)
 * [10 June](https://github.com/Nirvikalpa108/Learning/wiki/10-June)
+* [17 June](https://github.com/Nirvikalpa108/Learning/wiki/10-June)
 
 ### Retros
 * [8 April](https://github.com/Nirvikalpa108/Learning/wiki/8-April-Retro)
@@ -34,10 +35,12 @@ This is where I keep my notes on my coding learning journey
 
 Here I'm keeping notes of things I want to learn in Sprint 4.
 
-* React and Node.js CRUD app (start with freecodecamp's curriculum)
+* React and Node.js CRUD app (start with freecodecamp's curriculum) - ask Takuma for help
 * Complete vim exercism track
 * Write blog post on my project management system for my self-taught coding journey
 * Make my own personal website
 * Install Linux on a Thinkpad
 * Play with my new RaspPi!
 * Complete these [side projects](https://github.com/kkavita92/demystifying-tech-tests)
+* Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
+* Read a summary of Sandy Metz; single responsibility 
