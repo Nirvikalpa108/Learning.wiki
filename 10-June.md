@@ -1,17 +1,13 @@
 ### Sunday
-* Joko pair [React?]
+* Takuma paired on [ruby-fx](https://github.com/Nirvikalpa108/rubyfx)
 
 ### Saturday
-* Install Chase gems
-* Diaper [issue 735](https://github.com/rubyforgood/diaper/issues/735)
-* Chase pair [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
-* Brighton Ruby read and write up summary
+* Chase paired on [Diaper issue](https://github.com/rubyforgood/diaper/issues/735)
 
 ### Friday
 * Applied to [Rubyconf Columbia](https://www.papercall.io/cfps/2204/submissions/new) submitting the Jim talk.
 * Jim - contacted more potential interviewees, recommended by Chad.
-* Exercism triangle attempted
-* Paired with Takuma
+* Paired with Takuma on Exercism triangle
 * sent off Fullstack conf talk proposal [Death of a Maintainer, an open source user journey]
 
 ### Thursday
@@ -31,6 +27,8 @@
 * Watched how to [setup my RaspPi](https://www.youtube.com/watch?v=3VO4vGlQ1pg)
 
 ## Next week
+* Brighton Ruby read and write up summary
+* Install Chase gems
 * Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
 * Get RaspPi equipment
 * Make ruby-fx tests pass with [this article](https://thoughtbot.com/blog/using-hashes-to-bring-back-the-dinosaurs)
