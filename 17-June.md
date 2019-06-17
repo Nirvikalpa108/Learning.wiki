@@ -5,13 +5,15 @@
 * Attend Euruko
 
 ### Thursday
-* Brighton Ruby prep
 * Prepare Jim talk as a 5 minute lightening talk to give at Euruko 
 
 ### Wednesday
 * Brighton Ruby prep
-* Exercism complete
-* Codebar: ruby-fx - write tests for error messages and ask Rob about how to factor a change of base rate and file type
+* Exercism Matrix complete
+* Ruby-fx complete
+* Codebar attend
+* @torgo mentor call on Brighton Ruby
+* Chris mentor call
 
 ### Tuesday
 * Brighton Ruby prep
