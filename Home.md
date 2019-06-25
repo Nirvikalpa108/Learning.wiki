@@ -36,6 +36,7 @@ This is where I keep my notes on my coding learning journey
 
 Here I'm keeping notes of things I want to learn in Sprint 4.
 
+* Computer science reading
 * React and Node.js CRUD app (start with freecodecamp's curriculum) - ask Takuma for help
 * Complete vim exercism track
 * Write blog post on my project management system for my self-taught coding journey
