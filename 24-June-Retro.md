@@ -1,0 +1,1 @@
+This week was all about preparing for Brighton Ruby, which I did along with a pairing session with Chase on Diaper. I also managed to complete a couple of projects on Exercism, which was great. I really enjoyed this week as I was on holiday from work, so I managed to get a lot of learning done which was fantastic.
