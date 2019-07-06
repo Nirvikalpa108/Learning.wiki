@@ -12,7 +12,7 @@
 
 | July         | August           | September          |
 | ------------- |:-------------:| -------------:|
-| [Week 1]() & [Retro]()   | [Week 5]() & [Retro]() | [Week 9]() & [Retro]()        |
+| Brighton Ruby talk!!!   | [Week 5]() & [Retro]() | [Week 9]() & [Retro]()        |
 | [Week 2]() & [Retro]() | [Week 6]() & [Retro]()     |   [Week 10]() & [Retro]() |
 | [Week 3]() & [Retro]() | [Week 7]() & [Retro]()      |    [Week 11]() & [Retro]()        |
 | [Week 4]() & [Retro]() | [Week 8]() & [Retro]() | [Week 12]() & [Retro]()
