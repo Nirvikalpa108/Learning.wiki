@@ -3,9 +3,6 @@
 ## July to September 2019 
 * Complete Ruby Exercism track
 * Complete these [side projects](https://github.com/kkavita92/demystifying-tech-tests)
-* Computer science reading
-* Read Sandy Metz OOP
-* Play with my new RaspPi!
 
 ## April to June 2019 
 
@@ -17,11 +14,18 @@
 | [Week 4](https://github.com/Nirvikalpa108/Learning/wiki/29-April) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/29-April-Retro) | [Week 8](https://github.com/Nirvikalpa108/Learning/wiki/27-May) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/27-May-Retro) | [Week 12](https://github.com/Nirvikalpa108/Learning/wiki/24-June) & Retro
 
 ### Key achievements
-* [PRs](https://github.com/Nirvikalpa108/Learning/wiki/PRs---April-to-June-2019)
+* Q3-19 Full Retro
+* Completed 3x side projects on GitHub
+* Completed 30% Ruby Exercism Track
+* [Q3-19 PRs](https://github.com/Nirvikalpa108/Learning/wiki/PRs---April-to-June-2019)
 * Spoke at Hamburg Ruby Unconf
 * Attended Euruko in Rotterdam
 
-### Ideas for Oct-Nov 2019
+## Ideas for Oct-Nov 2019
+* Write the following talks; Death of a Maintainer, My First Year of Code, How to mentor a junior developer
+* Computer science reading
+* Read Sandy Metz OOP
+* Play with my new RaspPi!
 * React and Node.js CRUD app (start with freecodecamp's curriculum) - ask Takuma for help
 * Watch [intro to JS](https://scrimba.com/p/pPPeCy/c7veET3)
 * Complete vim exercism track
