@@ -1,8 +1,14 @@
 # Amina's learning journey 
 
-## July to September 2019 
+## July to September 2019
+**Goals**
 * Complete Ruby Exercism track
 * Complete these [side projects](https://github.com/kkavita92/demystifying-tech-tests)
+
+**Key achievements**
+* Spoke at Brighton Ruby conference
+* Spoke at Fullstack Conference
+* Attended Ruby for Good Washington
 
 | July         | August           | September          |
 | ------------- |:-------------:| -------------:|
