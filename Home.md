@@ -14,7 +14,7 @@
 | [Week 4](https://github.com/Nirvikalpa108/Learning/wiki/29-April) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/29-April-Retro) | [Week 8](https://github.com/Nirvikalpa108/Learning/wiki/27-May) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/27-May-Retro) | [Week 12](https://github.com/Nirvikalpa108/Learning/wiki/24-June) & Retro
 
 ### Key achievements
-* Q2-19 Full Retro
+* Q2-19 [Full Retro](https://github.com/Nirvikalpa108/Learning/wiki/Q2-19-Full-Retro)
 * Completed 3x side projects on GitHub
 * Completed 30% Ruby Exercism Track
 * [Q2-19 PRs](https://github.com/Nirvikalpa108/Learning/wiki/PRs---April-to-June-2019)
