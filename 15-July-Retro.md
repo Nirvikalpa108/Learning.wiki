@@ -1,0 +1,5 @@
+* This week was really good in that a senior developer at work kindly supported me by answering lots of my coding question. It made the world of difference to know that Tue-Fri I would have someone on hand to answer my questions. I feel so blessed. It means that I can progress a lot faster with my learning.
+* I spent most of the week working on my fx calculator and realising that the way I had designed the structure of my code wasn't serving me.
+* I had a great Friday where I visited Pixielabs' office hours and worked on re-structuring my fx script. I also visited Thoughtbot and paired on a new programme I'm writing, an ATM machine!
+* I also did a bit of work on an Exercism challenge called series, which is taking me some time to get my head around!
+* Next week I will go to Washington to attend Ruby for Good. I'm a bit nervous of the jetlag, but I know that the experience itself is going to be amazing not least because I will get to meet Chase and thank him in person for all the time he has spent pairing with me over the last several months. 
