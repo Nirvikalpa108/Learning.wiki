@@ -10,13 +10,6 @@
 * Spoke at Fullstack Conference
 * Attended Ruby for Good Washington
 
-| July         | August           | September          |
-| ------------- |:-------------:| -------------:|
-| Brighton Ruby!!!   | [Week 5]() & [Retro]() | [Week 9]() & [Retro]()        |
-| [Week 2](https://github.com/Nirvikalpa108/Learning/wiki/8-July) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/8-July-Retro) | [Week 6]() & [Retro]()     |   [Week 10]() & [Retro]() |
-| [Week 3](https://github.com/Nirvikalpa108/Learning/wiki/15-July) & [Retro](https://github.com/Nirvikalpa108/Learning/wiki/15-July-Retro) | [Week 7]() & [Retro]()      |    [Week 11]() & [Retro]()        |
-| [Week 4](https://github.com/Nirvikalpa108/Learning/wiki/22-July) & [Retro]() | [Week 8]() & [Retro]() | [Week 12]() & [Retro]()
-
 ## April to June 2019 
 
 | April         | May           | June          |
