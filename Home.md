@@ -2,8 +2,9 @@
 
 ## July to September 2019
 **Goals**
-* Complete Ruby Exercism track
-* Complete these [side projects](https://github.com/kkavita92/demystifying-tech-tests)
+* Do 2 JS exercism challenges every week
+* Read 2 chapters of the Programming in Scala book
+* Attend at least one Scala meetup
 
 **Key achievements**
 * Spoke at Brighton Ruby conference
