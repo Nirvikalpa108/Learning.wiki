@@ -6,12 +6,12 @@
 * Read 2 chapters of the Programming in Scala book
 * Attend at least one Scala meetup
 
-**Key achievements**
+**Q3-19 Key achievements**
 * Spoke at Brighton Ruby conference
 * Spoke at Fullstack Conference
 * Attended Ruby for Good Washington
 
-### Key achievements
+### Q2-19 Key achievements
 * Q2-19 [Full Retro](https://github.com/Nirvikalpa108/Learning/wiki/Q2-19-Full-Retro)
 * Completed 3x side projects on GitHub
 * Completed 30% Ruby Exercism Track
